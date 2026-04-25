@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  color: white;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: black;
+}
+
+.main-form {
+  display: flex;
+  padding: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.input-field {
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  margin: 8px;
+  width: 45%;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.submit-button {
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  margin: 8px;
+  width: 60%;
+  background-color: #0ea23fa3;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.submit-button:active {
+  transform: scale(0.95);
+}
+
+.main-div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px;
+}
+
+.main-cards {
+  width: 22vw;
+  height: 320px;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-img {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+
+.card-name {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: black;
+  margin: 12px 0px;
+}
+
+.card-role {
+  font-size: 16px;
+  line-height: 24px;
+  color: blue;
+  font-weight: 600;
+  margin: 5px 0px;
+}
+
+.card-desc {
+  font-size: 10px;
+  color: black;
+  font-weight: 600;
+  margin: 12px 0px;
+}
+
+.card-button {
+  padding: 5px 6px;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: bisque;
+  color: black;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 6px 0px;
+}
+
+.card-button:active {
+  transform: scale(0.95);
+}
