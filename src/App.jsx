@@ -8,17 +8,20 @@ const App = () => {
   const [userDesc, setuserDesc] = useState('');
   const [userRole, setuserRole] = useState('');
 
-  const [allUsers, setallUsers] = useState([]);
+  const localData = JSON.parse(localStorage.getItem('all-users')) || [];
+
+  const [allUsers, setallUsers] = useState(localData);
 
   const submitHandler = (e) => {
     e.preventDefault();
 
     // console.log(userName, userImage, userDesc, userRole);
 
-    const oldUsers = [...allUsers, { userName, userRole, userImage, userDesc }];
-    // oldUsers.push({ userName, userRole, userImage, userDesc });
+    const oldUsers = [...allUsers];
+    oldUsers.push({ userName, userRole, userImage, userDesc });
     // console.log(oldUsers);
     setallUsers(oldUsers);
+    localStorage.setItem('all-users', JSON.stringify(oldUsers));
 
     setuserName('');
     setuserImage('');
@@ -32,6 +35,7 @@ const App = () => {
     copyUser.splice(idx, 1);
 
     setallUsers(copyUser);
+    localStorage.setItem('all-users', JSON.stringify(copyUser));
   }
 
   return (
